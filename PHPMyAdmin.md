@@ -1,12 +1,23 @@
 # How to add a PHPMyAdmin container
 
-Update _docker-compose.yml_ file and add the following lines:
+- Update _docker-compose.yml_ file and add the following lines:
 
-    service:
-        # ...
-        phpmyadmin:
-            image: phpmyadmin/phpmyadmin
-            ports:
-                - "8080:80"
+```yml
+service:
+    # ...
+    phpmyadmin:
+    image: phpmyadmin/phpmyadmin
+        ports:
+            - "8080:80"
+```
+
+- Delete, re-build and start the stack:
+
+```sh
+$ docker-compose down
+$ docker rm $(docker ps -aq)
+$ docker-compose build
+$ docker-compose up -d
+```
 
 PHPMyAdmin will be available at: [symfony.dev:8080](http://symfony.dev:8080)
