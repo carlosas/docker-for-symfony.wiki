@@ -1,3 +1,5 @@
+# How to add a PHPMyAdmin container
+
 Update _docker-compose.yml_ file and add the following lines:
 
     service:
