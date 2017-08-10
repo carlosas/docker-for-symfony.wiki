@@ -32,6 +32,6 @@ $ docker-compose exec db mysql -u root -p # Connect to MySQL command line
 
 ---
 
-## You can also put the stack on steroids!
+## Put the stack on steroids!
 - [PHPMyAdmin](https://github.com/carlosas/full-docker-for-symfony-3/wiki/PHPMyAdmin)
 - RabbitMQ
