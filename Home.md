@@ -2,7 +2,7 @@
 
 ![stack structure](https://github.com/carlosas/full-docker-for-symfony-3/blob/master/doc/schema.png)
 
-:information_source: Setup information in the [main readme](https://github.com/carlosas/full-docker-for-symfony-3/blob/master/README.md)
+:information_source: Setup information in the [main readme](https://github.com/carlosas/full-docker-for-symfony-3/blob/master/README.md).
 
 ---
 ## Useful commands
