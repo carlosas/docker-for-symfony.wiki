@@ -8,25 +8,26 @@
 
 ## Useful commands
 
+- Docker commands
 ```sh
-# Docker commands
 $ docker stats $(docker inspect -f "{{ .Name }}" $(docker ps -q)) # Check CPU consumption
 $ docker stop $(docker ps -aq) # Stop all containers
 $ docker rm $(docker ps -aq) # Delete all containers
 $ docker rmi $(docker images -q) # Delete all images
+$ docker inspect $(docker ps -f name=nginx -q) | grep IPAddress | grep -o -E '[0-9\.]+' # Retrieve an IP Address (here for the nginx container)
+```
 
-# PHP commands
+- PHP commands
+```sh
 $ docker-compose exec php bash # Enter PHP bash
-$ symfony cache:clear # Clear Symfony's cache
-$ sudo chmod -R 777 var/cache var/logs var/sessions # Set cache/logs/sessions permissions
+/ symfony cache:clear # Clear Symfony's cache
+/ sudo chmod -R 777 var/cache var/logs var/sessions # Set cache/logs/sessions permissions
+```
 
-# MySQL commands
+- MySQL commands
+```sh
 $ docker-compose exec db mysql --version # Check MySQL version
 $ docker-compose exec db mysql -u root -p # Connect to MySQL command line
-
-# Retrieve an IP Address (here for the nginx container)
-$ docker inspect --format '{{ .NetworkSettings.Networks.dockersymfony_default.IPAddress }}' $(docker ps -f name=nginx -q)
-$ docker inspect $(docker ps -f name=nginx -q) | grep IPAddress | grep -o -E '[0-9\.]+'
 ```
 
 ---
