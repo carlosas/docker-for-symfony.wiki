@@ -1,0 +1,1 @@
+Welcome to the full-docker-for-symfony-3 wiki!
