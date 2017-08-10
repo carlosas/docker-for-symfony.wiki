@@ -1,6 +1,6 @@
 # How to add a PHPMyAdmin container
 
-- Update _docker-compose.yml_ file and add the following lines:
+1. Update _docker-compose.yml_ file and add the following lines:
 
 ```yml
 service:
@@ -11,7 +11,7 @@ service:
             - "8080:80"
 ```
 
-- Delete, re-build and start the stack:
+2. Delete, re-build and start the stack:
 
 ```sh
 $ docker-compose down
