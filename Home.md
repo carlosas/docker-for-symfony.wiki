@@ -2,9 +2,10 @@
 
 ![stack structure](https://github.com/carlosas/full-docker-for-symfony-3/blob/master/doc/schema.png)
 
-:information_source: Setup information in the [main readme](https://github.com/carlosas/full-docker-for-symfony-3/blob/master/README.md).
+:information_source: Setup instructions in the [main readme](https://github.com/carlosas/full-docker-for-symfony-3/blob/master/README.md).
 
 ---
+
 ## Useful commands
 
 ```sh
@@ -32,3 +33,4 @@ $ docker inspect $(docker ps -f name=nginx -q) | grep IPAddress | grep -o -E '[0
 
 ## You can also put the stack on steroids!
 - [PHPMyAdmin](https://github.com/carlosas/full-docker-for-symfony-3/wiki/PHPMyAdmin)
+- RabbitMQ
