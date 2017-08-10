@@ -30,6 +30,11 @@ $ docker-compose exec db mysql --version # Check MySQL version
 $ docker-compose exec db mysql -u root -p # Connect to MySQL command line
 ```
 
+- Redis commands
+```sh
+$ docker-compose exec redis redis-cli # Enter Redis Cli
+```
+
 ---
 
 ## Put the stack on steroids!
