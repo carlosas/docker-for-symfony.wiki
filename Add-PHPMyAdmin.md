@@ -1,5 +1,3 @@
-## How to add PHPMyAdmin
-
 Update _docker-compose.yml_ file and add the following lines:
 
     ```yml
