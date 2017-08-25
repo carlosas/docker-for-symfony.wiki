@@ -7,8 +7,8 @@ service:
     # ...
     phpmyadmin:
     image: phpmyadmin/phpmyadmin
-        ports:
-            - "8080:80"
+    ports:
+        - "8080:80"
 ```
 
 2. Delete, re-build and start the stack:
