@@ -1,4 +1,4 @@
-# Full Docker for Symfony 3
+# Full Docker for Symfony 4
 
 ![stack structure](https://github.com/carlosas/full-docker-for-symfony-3/blob/master/doc/schema.png)
 
